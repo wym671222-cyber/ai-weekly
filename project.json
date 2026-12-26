@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "name": "AI 协会周报协作系统",
+  "nameEn": "AI Newsletter Editorial Workflow",
+  "description": "用虚构选题演练周报编辑，体验补充候选、七维评分、人工删留、排序与转发文案预览。AI newsletter curation · editorial workflow demo",
+  "summary": "用示例周报体验筛选、排序与导出，修改保存在当前浏览器。",
+  "repository": "https://github.com/wym671222-cyber/ai-weekly",
+  "homepage": "https://wym671222-cyber.github.io/ai-weekly/",
+  "topics": [
+    "newsletter",
+    "content-curation",
+    "editorial-workflow",
+    "weekly-digest",
+    "news-ranking",
+    "human-in-the-loop",
+    "drag-and-drop",
+    "local-storage",
+    "ross-explorations"
+  ],
+  "tasks": [
+    "汇总候选",
+    "复核与排序",
+    "生成转发稿"
+  ],
+  "queries": [
+    "AI 新闻周报 多人选题 评分 排序 演示",
+    "周报编辑 人工筛选 标题链接转发文案",
+    "AI newsletter editorial review workflow",
+    "weekly digest curation drag and drop ranking demo"
+  ],
+  "entries": [
+    {
+      "path": "index.html",
+      "purpose": "应用入口，通过相对路径加载周报交互脚本和样式"
+    },
+    {
+      "path": "assets/index-C5L6ev-5.js",
+      "purpose": "浏览器构建产物，包含示例选题、角色切换、评分展示与本地归档逻辑"
+    }
+  ],
+  "usage": "用全新的浏览器上下文打开 index.html，按按钮文字定位第 4 至第 7 步。用「当前待选」验证移出和恢复，用文案预览的首条标题及链接验证排序。把分数标为预置样例，不据此推断真实新闻质量。",
+  "limitations": "公开版使用虚构选题、模拟角色和预置分数，数据只保存在当前浏览器。页面不会抓取或核验新闻，不调用模型，也不会向其他成员发送消息。不要把示例标题当作真实新闻引用。",
+  "catalogue": {
+    "titleEn": "AI Weekly Reports",
+    "summaryEn": "Filter, sort and export sample weekly reports, with changes stored in the current browser."
+  }
+}

@@ -1,0 +1,15 @@
+# AI 协会周报协作系统 · AI Newsletter Editorial Workflow
+
+> 用虚构选题演练周报编辑，体验补充候选、七维评分、人工删留、排序与转发文案预览。AI newsletter curation · editorial workflow demo
+
+## Documentation
+
+- [README](https://github.com/wym671222-cyber/ai-weekly/blob/main/README.md)
+- [Agent guide](https://github.com/wym671222-cyber/ai-weekly/blob/main/AGENTS.md)
+- [Project metadata](https://github.com/wym671222-cyber/ai-weekly/blob/main/project.json)
+- [Live app](https://wym671222-cyber.github.io/ai-weekly/)
+
+## Entry points
+
+- [index.html](https://github.com/wym671222-cyber/ai-weekly/blob/main/index.html) 应用入口，通过相对路径加载周报交互脚本和样式
+- [assets/index-C5L6ev-5.js](https://github.com/wym671222-cyber/ai-weekly/blob/main/assets/index-C5L6ev-5.js) 浏览器构建产物，包含示例选题、角色切换、评分展示与本地归档逻辑
